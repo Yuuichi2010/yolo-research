@@ -50,7 +50,7 @@
 
 ```bash
 # 1. Clone repo
-git clone https://github.com/Yukih/yolo-research.git
+git clone https://github.com/Yuuichi2010/yolo-research.git
 cd yolo-research
 
 # 2. Tao conda environment
